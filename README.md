@@ -64,6 +64,7 @@ The platform provides a scalable full-stack solution built with React, TypeScrip
 
 # 🏗️ System Architecture
 
+
 ```text
                     ┌─────────────────────┐
                     │     Frontend UI     │
@@ -84,7 +85,6 @@ The platform provides a scalable full-stack solution built with React, TypeScrip
       │   Database      │         │ AI Analytics    │
       │ MongoDB / SQL   │         │ Prediction      │
       └─────────────────┘         └─────────────────┘
-````
 
 ---
 
